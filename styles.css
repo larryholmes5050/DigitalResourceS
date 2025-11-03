@@ -1,0 +1,7 @@
+body { font-family: Arial, sans-serif; margin:0; padding:0; background:#f0f2f5; }
+.nav { background:#0b5; padding:12px; display:flex; align-items:center; justify-content:space-between; }
+.nav h1 { margin:0; font-size:18px; }
+.nav nav a { margin-left:12px; color:#000; text-decoration:none; font-weight:600; }
+.container { padding:20px; }
+.card { background:#fff; padding:20px; border-radius:8px; box-shadow:0 2px 6px rgba(0,0,0,.08); }
+input, button { padding:8px; margin:6px 0; width:100%; box-sizing:border-box; }
